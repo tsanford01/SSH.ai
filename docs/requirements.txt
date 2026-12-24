@@ -6,7 +6,7 @@ mkdocs-gen-files==0.5.0
 mkdocs-literate-nav==0.6.1
 mkdocs-section-index==0.3.8
 mkdocs-git-revision-date-plugin==0.3.2
-pymdown-extensions==10.3.1
+pymdown-extensions==11.0.1
 pygments==2.16.1
 pillow==10.3.0
 cairosvg==2.7.1

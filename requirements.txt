@@ -25,7 +25,7 @@ pytest-cov>=4.1.0
 pytest-qt>=4.2.0
 
 black==24.1.1
-pylint==3.0.3
+pylint==4.0.9
 mypy>=1.8.0 
 urllib3>=2.2.2 # not directly required, pinned by Snyk to avoid a vulnerability
 zipp>=3.19.1 # not directly required, pinned by Snyk to avoid a vulnerability
